@@ -24,6 +24,8 @@
     </linearGradient>
   </defs>
 </svg>
+![scanner](scanner.svg)
+
 # Vicente Hinojosa
 
 **Founder, Institute for Process-Centered Accountability (IPCA)**  
