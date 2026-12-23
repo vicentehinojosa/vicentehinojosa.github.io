@@ -17,3 +17,9 @@ Live site: https://vicentehinojosa.github.io/
 - `social-card.png` is the 1200 × 630 link preview image. `favicon.svg` is the site icon.
 
 After deployment, verify the live homepage, sitemap, robots.txt and share image; then add the URL-prefix property in Search Console, verify ownership, submit the sitemap, and request an inspection of the homepage. Establishing search tools and linking other profiles are separate from this code change.
+
+## Agent-readable overview
+
+- `llms.txt` is an optional, human-readable index of the public research and project-fit information, linked from the homepage. It is a convenience for agents that support the convention, not a search ranking claim.
+- Structured data includes three services and their direct section links. Contact context is visible to users as well as agents; no automated contracting or booking is provided.
+- The overview and the public site should stay consistent when research or services change. Search crawlers remain allowed by robots.txt.
