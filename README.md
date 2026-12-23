@@ -9,3 +9,11 @@ Professional website for Vicente Hinojosa, artist, writer, independent researche
 This is a static GitHub Pages site. Preview locally by serving the repository directory with a static HTTP server. No backend or API credentials are needed.
 
 Live site: https://vicentehinojosa.github.io/
+
+## Search and link previews
+
+- `robots.txt` and `sitemap.xml` advertise the single canonical public homepage; the retired diagnostic remains crawlable with a noindex directive.
+- The homepage includes descriptive metadata, Open Graph and Twitter card tags, and JSON-LD linking Vicente's public profile to the four SSRN working papers.
+- `social-card.png` is the 1200 × 630 link preview image. `favicon.svg` is the site icon.
+
+After deployment, verify the live homepage, sitemap, robots.txt and share image; then add the URL-prefix property in Search Console, verify ownership, submit the sitemap, and request an inspection of the homepage. Establishing search tools and linking other profiles are separate from this code change.
