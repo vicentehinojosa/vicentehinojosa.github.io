@@ -1,1 +1,25 @@
+# Vicente Hinojosa
 
+Professional website for Vicente Hinojosa, artist, writer, independent researcher and MA Philosophy student at Gonzaga University. The site presents public working papers in AI philosophy and Process-Centered Accountability (PCA), and a contact route for project consulting and research collaboration.
+
+- `index.html` — homepage, research, framework, consulting, about and contact
+- `the-framework.pdf` — existing foundational resource
+- `diagnostic.html` — notice redirecting visitors to the current professional practice
+
+This is a static GitHub Pages site. Preview locally by serving the repository directory with a static HTTP server. No backend or API credentials are needed.
+
+Live site: https://vicentehinojosa.github.io/
+
+## Search and link previews
+
+- `robots.txt` and `sitemap.xml` advertise the single canonical public homepage; the retired diagnostic remains crawlable with a noindex directive.
+- The homepage includes descriptive metadata, Open Graph and Twitter card tags, and JSON-LD linking Vicente's public profile to the four SSRN working papers.
+- `social-card.png` is the 1200 × 630 link preview image. `favicon.svg` is the site icon.
+
+After deployment, verify the live homepage, sitemap, robots.txt and share image; then add the URL-prefix property in Search Console, verify ownership, submit the sitemap, and request an inspection of the homepage. Establishing search tools and linking other profiles are separate from this code change.
+
+## Agent-readable overview
+
+- `llms.txt` is an optional, human-readable index of the public research and project-fit information, linked from the homepage. It is a convenience for agents that support the convention, not a search ranking claim.
+- Structured data includes three services and their direct section links. Contact context is visible to users as well as agents; no automated contracting or booking is provided.
+- The overview and the public site should stay consistent when research or services change. Search crawlers remain allowed by robots.txt.
