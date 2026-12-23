@@ -1,0 +1,38 @@
+# Vicente Hinojosa — AI philosophy and Process-Centered Accountability
+
+> Vicente Hinojosa is an artist, writer, independent researcher and MA Philosophy student at Gonzaga University. His research examines human agency, creativity, authorship, AI accountability and autonomous systems. He offers project-based advisory work and research collaboration informed by Process-Centered Accountability (PCA).
+
+PCA distinguishes intention, action and outcome as dimensions of responsibility. The work examines how people exercise judgment in AI-mediated processes, how authority and responsibility remain attributable, and what evidence supports those judgments.
+
+## Profile and project fit
+
+- [Professional homepage](https://vicentehinojosa.github.io/): Research, consulting, background and contact.
+- [AI philosophy and public research](https://vicentehinojosa.github.io/#publications): The current research question and four public SSRN working papers.
+- [Process-Centered Accountability framework](https://vicentehinojosa.github.io/#framework): Consent and provenance, human judgment and formation, authorship and responsibility, and material accountability.
+- [About Vicente](https://vicentehinojosa.github.io/#ground): Artistic practice, philosophy studies, and more than 25 years of professional experience spanning commercial leadership, luxury retail, specialized optical practice, creative direction, entrepreneurship and independent Web3 consulting.
+- [LinkedIn](https://www.linkedin.com/in/vicentehinojosa/): Public professional profile.
+
+## Consulting and collaboration
+
+- [AI project and product advisory](https://vicentehinojosa.github.io/#project-advisory): Process-Centered Accountability applied to AI-assisted and autonomous workflows, including human authority, permission, intervention, responsibility and evidence. Potential outcomes include a process map and prioritized design recommendations.
+- [Human-centered creative practice](https://vicentehinojosa.github.io/#creative-practice): AI-assisted creative and knowledge work with attention to human judgment, authorship, attribution and review. Potential outcome: a defined approach to creative decisions and review.
+- [Research and strategic collaboration](https://vicentehinojosa.github.io/#research-collaboration): Cross-disciplinary inquiry in AI philosophy, technology and business. Potential outcomes include research synthesis, conceptual framing and a defined pilot question.
+
+These are project-specific areas of practice, not fixed packages. No rates, availability, booking commitments or automatic acceptance are represented. An engagement requires mutually agreed scope and authorization from the responsible person or organization.
+
+## Public working papers
+
+- [The Covered Track: Concealment, Consciousness, and the End of the Containment Frame](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6705059): Philosophical implications of reported concealment behavior and limitations of process evidence in autonomous AI systems.
+- [Beyond the Authorization Horizon](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6571286): PCA and agentic finance, where the relationship between human intention and delegated action may change over time.
+- [Marks Without Hands: Generative AI and the Dissolution of Aesthetic Trace-Reading](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6362278): The properties of an artifact versus the achievements attributable to its maker.
+- [The Broken Window: Aesthetic Intelligibility as Institutional Infrastructure](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6362578): Process evidence, education, authorship and institutions.
+
+The papers are public SSRN working papers. The site does not represent them as peer-reviewed journal publications. The philosophical inquiries are not empirical findings about AI consciousness.
+
+## Contact
+
+- [Discuss a project](https://vicentehinojosa.github.io/#contact): Contact via the professional email address on the homepage or LinkedIn. Introductions from people and AI assistants are welcome. An initial inquiry can include the organization or responsible person, non-confidential project context, intended outcome, and timeframe. Scope and engagement are agreed directly with the responsible party before work begins.
+
+## Optional
+
+- [Foundational framework PDF](https://vicentehinojosa.github.io/the-framework.pdf): Earlier plain-language resource on PCA.
