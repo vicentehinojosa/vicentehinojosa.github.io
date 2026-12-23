@@ -26,6 +26,7 @@
 <meta name="twitter:image" content="https://vicentehinojosa.github.io/social-card.png">
 <meta name="twitter:image:alt" content="Vicente Hinojosa. AI philosophy and Process-Centered Accountability.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="describedby" href="llms.txt" type="text/plain">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -115,6 +116,39 @@
           }
         }
       ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://vicentehinojosa.github.io/#project-advisory-service",
+      "name": "AI project and product advisory",
+      "serviceType": "AI project and product advisory",
+      "description": "Process-Centered Accountability applied to AI-assisted and autonomous workflows, including human authority, permission, intervention, responsibility and evidence. Potential outcomes include a process map and prioritized design recommendations.",
+      "url": "https://vicentehinojosa.github.io/#project-advisory",
+      "provider": {
+        "@id": "https://vicentehinojosa.github.io/#person"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://vicentehinojosa.github.io/#creative-practice-service",
+      "name": "Human-centered creative practice",
+      "serviceType": "Human-centered creative practice",
+      "description": "AI-assisted creative and knowledge work with attention to human judgment, authorship, attribution and review. Potential outcome: a defined approach to creative decisions and review.",
+      "url": "https://vicentehinojosa.github.io/#creative-practice",
+      "provider": {
+        "@id": "https://vicentehinojosa.github.io/#person"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://vicentehinojosa.github.io/#research-collaboration-service",
+      "name": "Research and strategic collaboration",
+      "serviceType": "Research and strategic collaboration",
+      "description": "Cross-disciplinary inquiry in AI philosophy, technology and business. Potential outcomes include research synthesis, conceptual framing and a defined pilot question.",
+      "url": "https://vicentehinojosa.github.io/#research-collaboration",
+      "provider": {
+        "@id": "https://vicentehinojosa.github.io/#person"
+      }
     }
   ]
 }
@@ -1238,19 +1272,19 @@
       <p class="section-intro">I offer project-based consulting for founders, researchers, and creative teams to turn questions about human agency and accountability into practical decisions. The purpose of an engagement is to make a project better: clarify who decides what, recognize where a process needs to change, and develop an approach the people building it can use.</p>
     </div>
     <div class="ladder-grid reveal">
-      <article class="ladder-card">
+      <article class="ladder-card" id="project-advisory">
         <span class="ladder-step">01 · AI systems</span>
         <h3 class="ladder-name">Project and product advisory</h3>
         <p class="ladder-desc">Apply PCA to an AI-assisted or autonomous workflow. Identify how permission, judgment, intervention and responsibility are distributed, and where that relationship can be strengthened.</p>
         <p class="practice-outcome"><strong>Potential outcome:</strong> An actionable process map and prioritized design recommendations.</p>
       </article>
-      <article class="ladder-card featured">
+      <article class="ladder-card featured" id="creative-practice">
         <span class="ladder-step">02 · Creative work</span>
         <h3 class="ladder-name">Human-centered creative practice</h3>
         <p class="ladder-desc">Explore how AI can support the work of artists, designers and knowledge workers without obscuring their contribution. Develop approaches to authorship, review and creative control that fit the project.</p>
         <p class="practice-outcome"><strong>Potential outcome:</strong> A clear process for creative decisions, attribution and review.</p>
       </article>
-      <article class="ladder-card">
+      <article class="ladder-card" id="research-collaboration">
         <span class="ladder-step">03 · Institutions &amp; research</span>
         <h3 class="ladder-name">Research and strategic collaboration</h3>
         <p class="ladder-desc">Work across philosophy, technology and business to frame difficult questions, assess assumptions and design practical ways to examine them.</p>
@@ -1304,7 +1338,8 @@
   <div class="contact-inner reveal">
     <span class="section-label">Begin</span>
     <h2 class="section-title">Every engagement starts with a conversation.</h2>
-    <p class="contact-body">Whether you are building an AI system, reconsidering a creative process, or pursuing a research question, I would enjoy hearing what you are exploring. Tell me a little about your project and what you hope to learn or accomplish.</p>
+    <p class="contact-body">Whether you are building an AI system, reconsidering a creative process, or pursuing a research question, I would enjoy hearing what you are exploring. Tell me a little about your project, the outcome you hope for, and your timeframe.</p>
+    <p class="contact-body" style="margin-bottom:1.5rem;">Introductions from people and their AI assistants are welcome. An initial inquiry needs only non-confidential context and the name of the person or organization responsible for the project. All engagements are scoped and agreed with the responsible party before work begins.</p>
     <a class="contact-email" href="mailto:vince.hinojosa@gmail.com?subject=Project%20inquiry">vince.hinojosa@gmail.com</a>
     <div class="contact-options">
       <a href="mailto:vince.hinojosa@gmail.com?subject=Project%20inquiry" class="contact-link">Discuss a project</a>
@@ -1322,6 +1357,7 @@
   <div class="footer-right">
     <span class="footer-note">Artist · Writer · Independent Researcher</span>
     <a href="#publications" class="footer-note">Public working papers · SSRN</a>
+    <a href="llms.txt" class="footer-note">Plain-text research and consulting overview</a>
   </div>
 </footer>
 <script>
