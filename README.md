@@ -5,10 +5,15 @@ Professional website for Vicente Hinojosa, artist, writer, independent researche
 - `index.html` — homepage, research, framework, consulting, about and contact
 - `the-framework.pdf` — existing foundational resource
 - `diagnostic.html` — notice redirecting visitors to the current professional practice
+- `llms.txt` — plain-text research and project-fit index for humans and compatible agents
 
 This is a static GitHub Pages site. Preview locally by serving the repository directory with a static HTTP server. No backend or API credentials are needed.
 
 Live site: https://vicentehinojosa.github.io/
+
+Research profile: https://github.com/vicentehinojosa
+
+[Working-paper bibliography](https://github.com/vicentehinojosa/vicentehinojosa/blob/main/PUBLICATIONS.md) · [BibTeX](https://github.com/vicentehinojosa/vicentehinojosa/blob/main/publications.bib)
 
 ## Search and link previews
 
