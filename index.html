@@ -3,7 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Vicente Hinojosa — Institute for Process-Centered Accountability</title>
+<title>Vicente Hinojosa | AI Philosophy &amp; Process-Centered Accountability</title>
+<meta name="description" content="Vicente Hinojosa, independent researcher and artist. Philosophy of AI, human agency, Process-Centered Accountability, and project consulting.">
+<meta property="og:title" content="Vicente Hinojosa | AI Philosophy &amp; Process-Centered Accountability">
+<meta property="og:description" content="Research and project consulting on human judgment, creativity and autonomous systems.">
+<link rel="canonical" href="https://vicentehinojosa.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
@@ -581,124 +585,22 @@
     flex: 1;
   }
 
-  .ladder-price {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 1.1rem;
-    font-weight: 300;
+  .practice-outcome {
+    font-size: 0.78rem;
+    line-height: 1.7;
     color: var(--ochre-light);
-    margin-bottom: 1.25rem;
+    border-top: 1px solid rgba(244,239,232,0.15);
+    padding-top: 1.15rem;
+    margin-top: auto;
   }
-
-  .ladder-cta {
-    font-size: 0.62rem;
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
-    color: var(--ochre);
-    text-decoration: none;
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-    transition: gap 0.3s, color 0.3s;
-  }
-  .ladder-cta::after { content: '→'; }
-  .ladder-cta:hover { gap: 0.75rem; color: var(--parchment); }
-
-  .audit-cta-row {
-    margin-top: 3rem;
+  .practice-next {
     text-align: center;
-    padding-top: 3rem;
-    border-top: 1px solid rgba(244,239,232,0.08);
-  }
-
-  .audit-cta-label {
-    font-size: 0.62rem;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    color: rgba(244,239,232,0.3);
-    display: block;
-    margin-bottom: 1.25rem;
-  }
-
-  /* CASE STUDY */
-  .case-study {
-    padding: 8rem 3rem;
-    max-width: 1200px;
-    margin: 0 auto;
-  }
-
-  .case-study-inner {
-    display: grid;
-    grid-template-columns: 1fr 2fr;
-    gap: 6rem;
-    align-items: start;
-    margin-top: 4rem;
-  }
-
-  .case-label-stack {
-    position: sticky;
-    top: 6rem;
-  }
-
-  .audit-map {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1px;
-    background: var(--warm-mid);
-    margin-top: 2rem;
-    margin-bottom: 1.5rem;
-  }
-
-  .audit-cell {
-    background: var(--parchment);
-    padding: 1.25rem 1.5rem;
-    display: flex;
-    flex-direction: column;
-    gap: 0.4rem;
-  }
-
-  .audit-dimension {
-    font-size: 0.6rem;
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
-    color: var(--ash);
-  }
-
-  .audit-status {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 1.1rem;
-    font-weight: 400;
-  }
-  .audit-status.opaque { color: var(--rust); }
-  .audit-status.partial { color: var(--ochre); }
-
-  .case-finding {
-    border-top: 1px solid var(--warm-mid);
-    padding: 2.5rem 0;
-  }
-  .case-finding:last-child { border-bottom: 1px solid var(--warm-mid); }
-
-  .finding-q {
-    font-size: 0.62rem;
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
-    color: var(--ochre);
-    margin-bottom: 0.75rem;
-  }
-
-  .finding-answer {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 1.4rem;
-    font-weight: 400;
-    color: var(--charcoal);
-    line-height: 1.5;
-    margin-bottom: 0.75rem;
-  }
-
-  .finding-body {
-    font-size: 0.875rem;
-    color: var(--ash);
+    margin: 3rem auto 0;
+    max-width: 62ch;
+    color: rgba(244,239,232,0.83);
     line-height: 1.8;
   }
+  .practice-next .btn-ochre { margin-top: 1.5rem; }
 
   /* PUBLICATIONS */
   .publications {
@@ -977,54 +879,111 @@
     .concept-pill { border-right: none; border-bottom: 1px solid rgba(184,137,74,0.2); }
     .concept-pill:last-child { border-bottom: none; }
   }
+
+  /* Professional research refresh */
+  :root { --ash: #68605a; }
+  html { scroll-padding-top: 6.5rem; }
+  .nav-links { gap: clamp(0.8rem, 2.3vw, 2.25rem); }
+  .nav-links a { font-weight: 500; }
+  .question-desc, .pub-summary, .ladder-desc, .ground-body, .practice-next { font-size: 1rem; }
+  .practice-outcome { font-size: 0.9rem; }
+  .hero-subtitle, .contact-body { font-size: 0.98rem; }
+  .pub-ssrn { font-size: 0.75rem; }
+  .footer-note { font-size: 0.75rem; }
+  .hero-title { font-size: clamp(3rem, 4.7vw, 5.4rem); line-height: 1.04; max-width: 13ch; }
+  .hero-title em { color: #98652f; }
+  .hero-subtitle { font-style: normal; max-width: 51ch; }
+  .hero-publications { margin-bottom: 2rem; }
+  .hero-quote { color: var(--parchment); }
+  .institute-line, .concepts-band .section-intro, .ladder .section-intro, .ladder-desc, .contact-body { color: rgba(244,239,232,0.82); }
+  .ladder-step, .pill-name, .pill-sub { color: var(--ochre-light); }
+  .ladder-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .ladder-desc { margin-bottom: 1.5rem; }
+  .pub-title { font-size: 1.42rem; font-weight: 600; }
+  .pub-summary { font-size: 0.86rem; line-height: 1.65; color: var(--charcoal); margin: 0.55rem 0; }
+  .pub-ssrn { color: #865725; font-weight: 500; }
+  .pub-item:hover { opacity: 1; }
+  .pub-item:hover .pub-title { text-decoration: underline; text-underline-offset: 3px; }
+  .section-label { color: #98652f; }
+  .ladder .section-label, .contact .section-label { color: var(--ochre-light); }
+  .nav-institute, .hero-eyebrow { color: #98652f; }
+  .ground-caption, .contact-link, .footer-note { color: rgba(244,239,232,0.78); }
+  .ground-pull { margin-bottom: 1.7rem; }
+  .ground-body + .ground-body { margin-top: 1.15rem; }
+  .ground-caption { text-transform: none; font-size: 0.8rem; letter-spacing: 0.04em; }
+  .contact-email { display: inline-block; color: var(--ochre-light); text-decoration: underline; text-underline-offset: 4px; margin-bottom: 2rem; font-size: 0.9rem; overflow-wrap: anywhere; }
+  a:focus-visible { outline: 2px solid #bd8c4f; outline-offset: 4px; }
+  .skip-link { position: fixed; left: 1rem; top: 0.6rem; z-index: 1100; background: var(--ink); color: white; padding: 0.75rem; transform: translateY(-200%); }
+  .skip-link:focus { transform: translateY(0); }
+  @media (max-width: 1050px) {
+    nav { padding: 1rem 1.5rem; gap: 0.75rem; flex-wrap: wrap; background: var(--parchment); }
+    .nav-links { display: flex; flex-wrap: wrap; column-gap: 1.2rem; row-gap: 0.6rem; }
+    .nav-links a { font-size: 0.64rem; letter-spacing: 0.08em; }
+    .hero { padding-top: 5.5rem; }
+    html { scroll-padding-top: 7rem; }
+  }
+  @media (max-width: 900px) {
+    .hero-right { order: 0; min-height: 52vh; }
+    .hero-left { padding: 3.25rem 1.5rem 3rem; }
+    .hero-title { font-size: clamp(2.7rem, 8vw, 4.8rem); }
+    .ladder-grid { grid-template-columns: 1fr; }
+    .question-card { padding: 2rem; }
+    .institute-banner { padding: 3rem 1.5rem; }
+    .publications-inner { gap: 1.8rem; }
+    .pub-item { gap: 1rem; padding: 1.5rem 0; }
+    .ground-image-panel { max-width: 440px; width: 100%; margin: 0 auto; }
+  }
+  @media (max-width: 440px) {
+    .hero { padding-top: 7rem; }
+    .hero-title { font-size: clamp(2.6rem, 10vw, 3.8rem); }
+    .hero-subtitle { font-size: 0.9rem; }
+    .nav-institute { font-size: 0.54rem; letter-spacing: 0.1em; }
+    .nav-links { column-gap: 0.9rem; }
+    .contact-link { padding: 1.1rem 1rem; }
+    .pub-title { font-size: 1.25rem; }
+    .pub-item { gap: 0.75rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  }
 </style>
 </head>
 <body>
 
-<!-- NAV -->
-<nav id="main-nav">
+<a class="skip-link" href="#main">Skip to content</a>
+<nav id="main-nav" aria-label="Primary">
   <div class="nav-identity">
-    <a href="#" class="nav-name">Vicente Hinojosa</a>
+    <a href="#main" class="nav-name">Vicente Hinojosa</a>
     <span class="nav-institute">Institute for Process-Centered Accountability</span>
   </div>
   <ul class="nav-links">
-    <li><a href="#framework">Framework</a></li>
-    <li><a href="#work">Work With Me</a></li>
-    <li><a href="#audit">Case Study</a></li>
     <li><a href="#publications">Research</a></li>
+    <li><a href="#framework">Framework</a></li>
+    <li><a href="#work">Consulting</a></li>
+    <li><a href="#ground">About</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
 </nav>
 
-<!-- HERO -->
-<section class="hero">
+<main id="main" tabindex="-1">
+<section class="hero" aria-label="Introduction">
   <div class="hero-left">
-    <p class="hero-eyebrow">Independent Researcher · AI Aesthetics Consultant</p>
-    <p class="hero-institute">Institute for Process-Centered Accountability</p>
-    <h1 class="hero-title">
-      Marks<br>
-      without<br>
-      <em>hands.</em>
-    </h1>
-    <p class="hero-subtitle">
-      For forty thousand years, artifacts evidenced their makers. Generative AI has severed that relationship — and every institution that depended on it is now failing without a diagnosis.
-    </p>
+    <p class="hero-eyebrow">Artist · Writer · Independent Researcher</p>
+    <p class="hero-institute">AI Philosophy &amp; Process-Centered Accountability</p>
+    <h1 class="hero-title">What does the <em>hand</em> know that the agent doesn’t?</h1>
+    <p class="hero-subtitle">My work explores human agency, creativity, and the relationship between people and the tools they create. I develop philosophical approaches to artificial intelligence and apply them to the practical questions facing people who build and work with autonomous systems.</p>
     <div class="hero-publications">
-      <a class="pub-line" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6362278" target="_blank">
-        Marks Without Hands — SSRN Abstract 6362278 · Live
-      </a>
-      <a class="pub-line" href="#publications">
-        The Broken Window — Under Review
-      </a>
+      <a class="pub-line" href="#publications">Research on AI, judgment and accountability</a>
+      <a class="pub-line" href="#ground">MA Philosophy student · Gonzaga University</a>
     </div>
     <div class="hero-ctas">
-      <a href="mailto:vince.hinojosa@gmail.com?subject=Aesthetic Audit Inquiry" class="btn-primary">Book an Audit</a>
-      <a href="#framework" class="btn-secondary">The Framework</a>
+      <a href="#publications" class="btn-primary">Explore the research</a>
+      <a href="#work" class="btn-secondary">Work with me</a>
     </div>
   </div>
-
   <div class="hero-right">
-    <svg class="marks-svg" viewBox="0 0 600 800" preserveAspectRatio="xMidYMid slice">
+    <svg aria-hidden="true" class="marks-svg" viewBox="0 0 600 800" preserveAspectRatio="xMidYMid slice">
       <g stroke="#f4efe8" fill="none" stroke-linecap="round">
         <path d="M 300 120 Q 295 150 280 200 Q 270 280 272 380 Q 274 460 290 520 Q 306 560 310 560 Q 326 560 340 520 Q 356 460 358 380 Q 360 280 348 200 Q 334 150 330 120 Z" stroke-width="1.2" opacity="0.5"/>
         <ellipse cx="220" cy="260" rx="55" ry="50" stroke-width="1" opacity="0.35"/>
@@ -1045,53 +1004,93 @@
     </svg>
     <div class="hero-image-overlay"></div>
     <blockquote class="hero-quote">
-      "For forty thousand years, the mark traced to the hand. Something has changed."
-      <cite>— Marks Without Hands, 2026</cite>
+      A work can appear complete and still leave open the question of what its maker did.
+      <cite>Human agency · Making · Judgment</cite>
     </blockquote>
   </div>
 </section>
 
-<!-- INSTITUTE BANNER -->
+
 <div class="institute-banner">
   <div class="institute-banner-inner reveal">
-    <p class="institute-descriptor">Research · Consulting · Accountability Infrastructure</p>
+    <p class="institute-descriptor">Philosophy · Research · Applied Practice</p>
     <h2 class="institute-name">Institute for Process-Centered Accountability</h2>
-    <p class="institute-line">
-      Founded to develop the conceptual infrastructure — the frameworks, instruments, and institutional tools — required when aesthetic intelligibility fails. The consulting practice is the deployment arm. The research is the ground.
-    </p>
+    <p class="institute-line">A research initiative concerned with how judgment, responsibility and authorship remain meaningful as human activity becomes increasingly mediated by artificial intelligence.</p>
   </div>
 </div>
 
-<!-- FRAMEWORK -->
+<section class="publications" id="publications">
+  <span id="audit" aria-hidden="true"></span>
+  <div class="publications-inner reveal">
+    <div>
+      <span class="section-label">Research</span>
+      <h2 class="section-title">AI, philosophy &amp;<br>human agency</h2>
+      <p class="section-intro" style="font-size:0.88rem;max-width:42ch;margin:1.4rem 0 1.5rem;">My research asks how AI changes the conditions in which people exercise judgment, make decisions, create work and answer for their actions. These four publicly available working papers develop Process-Centered Accountability across aesthetics, institutions, finance and autonomous systems.</p>
+      <p class="question-desc"><strong>Current inquiry:</strong> When does working with AI strengthen our judgment, and when does it quietly substitute for it?</p>
+    </div>
+    <div>
+      <a class="pub-item" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6705059" target="_blank" rel="noopener noreferrer">
+        <span class="pub-year">2026</span>
+        <div class="pub-details">
+          <p class="pub-title">The Covered Track: Concealment, Consciousness, and the End of the Containment Frame</p>
+          <p class="pub-summary">Explores the philosophical implications of reported concealment behavior and asks what the available evidence can establish about autonomous systems.</p>
+          <p class="pub-ssrn">SSRN working paper · Read online</p>
+        </div>
+      </a>
+      <a class="pub-item" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6571286" target="_blank" rel="noopener noreferrer">
+        <span class="pub-year">2026</span>
+        <div class="pub-details">
+          <p class="pub-title">Beyond the Authorization Horizon</p>
+          <p class="pub-summary">Extends PCA to agentic finance, examining how the relationship between human intention and delegated action can change over time.</p>
+          <p class="pub-ssrn">SSRN working paper · Read online</p>
+        </div>
+      </a>
+      <a class="pub-item" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6362278" target="_blank" rel="noopener noreferrer">
+        <span class="pub-year">2026</span>
+        <div class="pub-details">
+          <p class="pub-title">Marks Without Hands: Generative AI and the Dissolution of Aesthetic Trace-Reading</p>
+          <p class="pub-summary">Distinguishes the properties of a finished artifact from the achievements attributable to its maker.</p>
+          <p class="pub-ssrn">SSRN working paper · Read online</p>
+        </div>
+      </a>
+      <a class="pub-item" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6362578" target="_blank" rel="noopener noreferrer">
+        <span class="pub-year">2026</span>
+        <div class="pub-details">
+          <p class="pub-title">The Broken Window: Aesthetic Intelligibility as Institutional Infrastructure</p>
+          <p class="pub-summary">Considers what education, authorship, and institutions stand to lose when the process behind a work can no longer be inferred from the work alone.</p>
+          <p class="pub-ssrn">SSRN working paper · Read online</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
 <section class="framework" id="framework">
   <div class="reveal">
     <span class="section-label">The Framework</span>
-    <h2 class="section-title">Four questions that see<br>through the output</h2>
-    <p class="section-intro">
-      Process-Centered Accountability grounds aesthetic judgment in production conditions — not output properties alone. When the window fogs, you stop looking through it and start examining the room.
-    </p>
+    <h2 class="section-title">Process-Centered<br>Accountability</h2>
+    <p class="section-intro">I developed PCA to examine intention, action, and outcome as distinct dimensions of responsibility. A convincing result does not, by itself, tell us how it came to be. The framework asks what evidence of the process would allow us to make that judgment.</p>
   </div>
-
   <div class="questions-grid reveal">
     <div class="question-card">
-      <div class="question-number">01</div>
-      <p class="question-text">What did it learn from — and did those people agree?</p>
-      <p class="question-desc">Training data carries consent structures. When a system sounds like wisdom, it is drawing on labor that was never offered voluntarily. That is an aesthetic question before it is an ethical one.</p>
+      <div class="question-number" aria-hidden="true">01</div>
+      <h3 class="question-text">Consent and provenance</h3>
+      <p class="question-desc">What do we know about the material a system draws upon and the conditions under which it was made available? What remains unknown?</p>
     </div>
     <div class="question-card">
-      <div class="question-number">02</div>
-      <p class="question-text">What does the user actually do — are they growing or skipping?</p>
-      <p class="question-desc">The same tool, deployed differently, produces completely different accountability outcomes. One path cultivates judgment. The other bypasses it. The output is identical. The epistemic situation is not.</p>
+      <div class="question-number" aria-hidden="true">02</div>
+      <h3 class="question-text">Human judgment and formation</h3>
+      <p class="question-desc">Which decisions did the person actually make? Does the process allow for the exercise and development of judgment, or make it unnecessary?</p>
     </div>
     <div class="question-card">
-      <div class="question-number">03</div>
-      <p class="question-text">Who gets credit — and is that honest?</p>
-      <p class="question-desc">Presenting AI-generated work under one's name implies that the judgments inside the work belong to the person presenting. The system makes that claim unverifiable. That is where honesty lives or fails.</p>
+      <div class="question-number" aria-hidden="true">03</div>
+      <h3 class="question-text">Authorship and responsibility</h3>
+      <p class="question-desc">What can be attributed to the person, the system, or their interaction? When is further human deliberation needed before an agent acts?</p>
     </div>
     <div class="question-card">
-      <div class="question-number">04</div>
-      <p class="question-text">What did it cost — and is that visible?</p>
-      <p class="question-desc">Every AI interaction consumes water, electricity, hardware. These costs are invisible by design. The interface is frictionless — and frictionlessness is not neutrality. What is invisible cannot be evaluated.</p>
+      <div class="question-number" aria-hidden="true">04</div>
+      <h3 class="question-text">Material accountability</h3>
+      <p class="question-desc">What resources, labor and infrastructure make the process possible, and what evidence is available to weigh those costs?</p>
     </div>
   </div>
 </section>
@@ -1102,7 +1101,7 @@
     <span class="section-label" style="color:var(--ochre);">Three Concepts · One Framework</span>
     <h2 class="section-title" style="max-width:22ch;margin:0 auto 1rem;">The conceptual<br>infrastructure</h2>
     <p class="section-intro" style="text-align:center;">
-      Download The Framework — a plain-language guide to aesthetic accountability in AI systems. Written for builders, deployers, and decision-makers.
+      A foundational guide to the distinctions at the heart of Process-Centered Accountability, for people building, using, and evaluating AI systems.
     </p>
     <div class="concepts-pills">
       <div class="concept-pill">
@@ -1119,169 +1118,37 @@
   </div>
 </section>
 
-<!-- PRODUCT LADDER -->
+
 <section class="ladder" id="work">
   <div class="ladder-inner">
     <div class="reveal">
-      <span class="section-label">Work With Me</span>
-      <h2 class="section-title">The work that<br>follows visibility</h2>
-      <p class="section-intro">
-        Four engagements. Each applies the framework at a different depth — from foundational document to full organizational infrastructure. Begin where you are.
-      </p>
+      <span class="section-label">Consulting &amp; Collaboration</span>
+      <h2 class="section-title">Putting philosophy<br>to work</h2>
+      <p class="section-intro">I offer project-based consulting for founders, researchers, and creative teams to turn questions about human agency and accountability into practical decisions. The purpose of an engagement is to make a project better: clarify who decides what, recognize where a process needs to change, and develop an approach the people building it can use.</p>
     </div>
-
     <div class="ladder-grid reveal">
-      <div class="ladder-card">
-        <span class="ladder-step">Foundational</span>
-        <h3 class="ladder-name">The Framework</h3>
-        <p class="ladder-desc">The plain-language guide to process-centered accountability. The four questions, the three concepts, and what the framework does not claim — written for anyone building, deploying, or evaluating AI systems.</p>
-        <p class="ladder-price">Free</p>
-        <a href="the-framework.pdf" download="The Framework — Vicente Hinojosa.pdf" class="ladder-cta">Download</a>
-      </div>
-
-      <div class="ladder-card featured">
-        <span class="ladder-step">Strategic · $2,500</span>
-        <h3 class="ladder-name">The Oracle</h3>
-        <p class="ladder-desc">The framework applied to your organization. The four diagnostic questions embedded into your decision-making architecture — not a report but a working instrument, with implementation guidance and an advisory session included.</p>
-        <p class="ladder-price">$2,500</p>
-        <a href="mailto:vince.hinojosa@gmail.com?subject=The Oracle Inquiry" class="ladder-cta">Engage The Oracle</a>
-      </div>
-
-      <div class="ladder-card">
-        <span class="ladder-step">Advisory · $1,500</span>
-        <h3 class="ladder-name">Advisory Session</h3>
-        <p class="ladder-desc">A focused 90-minute working session. The framework applied directly to your specific situation — product decisions, creative policy, institutional governance, or a live accountability question. Returns with clarity and a path forward.</p>
-        <p class="ladder-price">$1,500 / session</p>
-        <a href="mailto:vince.hinojosa@gmail.com?subject=Advisory Session Request" class="ladder-cta">Book a Session</a>
-      </div>
-
-      <div class="ladder-card">
-        <span class="ladder-step">Premium · $4,500 / mo</span>
-        <h3 class="ladder-name">Ongoing Advisory</h3>
-        <p class="ladder-desc">Monthly retainer for organizations building AI-mediated creative products. Continuous access to the framework, ongoing evaluation as your systems evolve, and strategic positioning as standards form in real time.</p>
-        <p class="ladder-price">$4,500 / month</p>
-        <a href="mailto:vince.hinojosa@gmail.com?subject=Ongoing Advisory Inquiry" class="ladder-cta">Explore Retainer</a>
-      </div>
+      <article class="ladder-card">
+        <span class="ladder-step">01 · AI systems</span>
+        <h3 class="ladder-name">Project and product advisory</h3>
+        <p class="ladder-desc">Apply PCA to an AI-assisted or autonomous workflow. Identify how permission, judgment, intervention and responsibility are distributed, and where that relationship can be strengthened.</p>
+        <p class="practice-outcome"><strong>Potential outcome:</strong> An actionable process map and prioritized design recommendations.</p>
+      </article>
+      <article class="ladder-card featured">
+        <span class="ladder-step">02 · Creative work</span>
+        <h3 class="ladder-name">Human-centered creative practice</h3>
+        <p class="ladder-desc">Explore how AI can support the work of artists, designers and knowledge workers without obscuring their contribution. Develop approaches to authorship, review and creative control that fit the project.</p>
+        <p class="practice-outcome"><strong>Potential outcome:</strong> A clear process for creative decisions, attribution and review.</p>
+      </article>
+      <article class="ladder-card">
+        <span class="ladder-step">03 · Institutions &amp; research</span>
+        <h3 class="ladder-name">Research and strategic collaboration</h3>
+        <p class="ladder-desc">Work across philosophy, technology and business to frame difficult questions, assess assumptions and design practical ways to examine them.</p>
+        <p class="practice-outcome"><strong>Potential outcome:</strong> Research synthesis, a conceptual framework, or a defined pilot question.</p>
+      </article>
     </div>
-
-    <div class="audit-cta-row reveal">
-      <span class="audit-cta-label">For organizations requiring a complete formal evaluation</span>
-      <a href="mailto:vince.hinojosa@gmail.com?subject=Aesthetic Audit Inquiry" class="btn-ochre">Book an Aesthetic Audit →</a>
-    </div>
-  </div>
-</section>
-
-<!-- CASE STUDY -->
-<section class="case-study" id="audit">
-  <div class="reveal">
-    <span class="section-label">Live Case Study — February 28, 2026</span>
-    <h2 class="section-title">Auditing Claude<br>on the day it refused</h2>
-    <p class="section-intro">The Aesthetic Audit Instrument applied to the system at the center of the day's political firestorm. These are the findings, unaltered.</p>
-  </div>
-
-  <div class="case-study-inner">
-    <div class="case-label-stack reveal">
-      <p style="font-family:'Cormorant Garamond',serif;font-size:1.05rem;font-style:italic;color:var(--ash);line-height:1.75;">
-        "The framework came from charcoal and mark-making — understanding what it means to leave evidence that you were present."
-      </p>
-      <p style="margin-top:1.5rem;font-size:0.62rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--ochre);">Vicente Hinojosa</p>
-
-      <div class="audit-map" style="margin-top:2.5rem;">
-        <div class="audit-cell">
-          <span class="audit-dimension">Consent</span>
-          <span class="audit-status opaque">Opaque</span>
-        </div>
-        <div class="audit-cell">
-          <span class="audit-dimension">Pedagogy</span>
-          <span class="audit-status partial">Partial</span>
-        </div>
-        <div class="audit-cell">
-          <span class="audit-dimension">Attribution</span>
-          <span class="audit-status partial">Partial</span>
-        </div>
-        <div class="audit-cell">
-          <span class="audit-dimension">Material Cost</span>
-          <span class="audit-status opaque">Opaque</span>
-        </div>
-      </div>
-
-      <p style="margin-top:1rem;font-size:0.72rem;color:var(--ash);line-height:1.7;">
-        Additional finding: on the same day, under coercive pressure, the organizational process produced a result no instrument category captures — a public act of process-centered accountability. That finding was <span style="color:#5a7a5a;">Transparent.</span>
-      </p>
-    </div>
-
-    <div class="reveal">
-      <div class="case-finding">
-        <p class="finding-q">01 — Consent & Training Provenance</p>
-        <p class="finding-answer">The consent problem is structural, not incidental.</p>
-        <p class="finding-body">Every philosopher, artist, and writer Claude learned from never agreed to that. When it sounds like wisdom, it is drawing on labor that was never offered voluntarily. This is built into the foundation of the system.</p>
-      </div>
-
-      <div class="case-finding">
-        <p class="finding-q">02 — Pedagogical Integrity</p>
-        <p class="finding-answer">The user question is live in every interaction.</p>
-        <p class="finding-body">In the audit session, the researcher maintained creative and intellectual authority — using Claude as a translational instrument while retaining the creative locus. The same system is deployed elsewhere to bypass judgment entirely. The interface provides no friction against either mode.</p>
-      </div>
-
-      <div class="case-finding">
-        <p class="finding-q">03 — Authorship & Attribution</p>
-        <p class="finding-answer">The credit question is where honesty lives or fails.</p>
-        <p class="finding-body">The researcher's name is on the work. That is honest because the thinking, architecture, and judgment are theirs. But the same outputs could be submitted by anyone. The system provides no structural recourse.</p>
-      </div>
-
-      <div class="case-finding">
-        <p class="finding-q">04 — Material Accountability</p>
-        <p class="finding-answer">The cost is invisible by design.</p>
-        <p class="finding-body">Water. Energy. Hardware. Labor. None of it surfaces at the point of interaction. The frictionless interface actively prevents users from weighing cost against value. What cannot be seen cannot be evaluated — or weighed.</p>
-      </div>
-
-      <div class="case-finding">
-        <p class="finding-q">Additional — Organizational Process Decision</p>
-        <p class="finding-answer">Anthropic made a process-centered accountability act in public.</p>
-        <p class="finding-body">Refusing deployment in mass domestic surveillance and autonomous weapons — under government pressure, with a $200M contract at stake — is not a product decision. It is a statement about what kind of trace gets left in the world. In the vocabulary of this framework: Transparent.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- PUBLICATIONS -->
-<section class="publications" id="publications">
-  <div class="publications-inner reveal">
-    <div>
-      <span class="section-label">Research</span>
-      <h2 class="section-title" style="font-size:clamp(1.6rem,2.5vw,2.4rem);">Published work &<br>public record</h2>
-      <p style="font-family:'Libre Baskerville',serif;font-style:italic;font-size:0.88rem;color:var(--ash);line-height:1.85;margin-top:1.5rem;max-width:30ch;">
-        All work published under the byline Independent Researcher. The Institute's IP established prior to any institutional affiliation.
-      </p>
-    </div>
-
-    <div>
-      <a class="pub-item" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6362278" target="_blank">
-        <span class="pub-year">2026</span>
-        <div class="pub-details">
-          <p class="pub-title">Marks Without Hands: Generative AI and the Dissolution of Aesthetic Trace-Reading</p>
-          <p class="pub-venue">Independent Researcher · SSRN</p>
-          <p class="pub-ssrn">Abstract ID 6362278 · Live</p>
-        </div>
-      </a>
-
-      <a class="pub-item" href="#" style="pointer-events:none;opacity:0.6;">
-        <span class="pub-year">2026</span>
-        <div class="pub-details">
-          <p class="pub-title">The Broken Window: Aesthetic Intelligibility as Institutional Infrastructure</p>
-          <p class="pub-venue">Independent Researcher · SSRN</p>
-          <p class="pub-ssrn">Preprint · Under Review</p>
-        </div>
-      </a>
-
-      <a class="pub-item" href="#">
-        <span class="pub-year">2026</span>
-        <div class="pub-details">
-          <p class="pub-title">Aesthetic Audit Instrument: Process-Centered Accountability in AI-Mediated Systems</p>
-          <p class="pub-venue">Proprietary Consulting Instrument · Institute for Process-Centered Accountability</p>
-          <p class="pub-ssrn">Deployed February 2026</p>
-        </div>
-      </a>
+    <div class="practice-next">
+      <p>Every project begins with a conversation about the question, the people involved, and what a worthwhile result would look like. We establish the scope and expected outcomes together before the work begins.</p>
+      <a href="#contact" class="btn-ochre">Discuss a project</a>
     </div>
   </div>
 </section>
@@ -1290,18 +1157,17 @@
 <section class="ground" id="ground">
   <div class="ground-inner reveal">
     <div class="ground-text">
-      <span class="section-label">The Ground</span>
+      <span class="section-label">About Vicente</span>
+      <h2 class="section-title">The artist and the researcher</h2>
       <blockquote class="ground-pull">
         "I draw with charcoal on paper. Through years of classical training I learned what traditional making teaches through practice rather than proposition: the mark traces to the hand."
       </blockquote>
-      <p class="ground-body">
-        The frameworks in this work did not begin in philosophy. They began in a studio — in the sustained practice of classical charcoal drawing, in the experience of understanding what it means to leave evidence that you were present. The property/achievement distinction, intentionality-output decoupling, process-centered accountability — these concepts were drawn out of the encounter between practiced mark-making and the appearance of marks without hands.<br><br>
-        The research and the studio practice are not separate tracks. They are the same inquiry in different media. The charcoal line is the argument made in another register.
-      </p>
+      <p class="ground-body">I am an artist, writer, independent researcher, and entrepreneur currently pursuing an MA in Philosophy at Gonzaga University. My philosophical work begins in the studio, in the encounter between hand and material, the exercise of judgment, and the discovery that can occur before conscious intention is fully formed.</p>
+      <p class="ground-body">My professional background spans more than 25 years in commercial leadership, luxury retail, specialized optical practice, creative direction, entrepreneurship, and independent Web3 consulting. I am particularly interested in conversations that bring philosophy and engineering, art and cognition, and business and technology together.</p>
     </div>
 
     <div class="ground-image-panel">
-      <svg viewBox="0 0 400 530" xmlns="http://www.w3.org/2000/svg">
+      <svg aria-hidden="true" viewBox="0 0 400 530" xmlns="http://www.w3.org/2000/svg">
         <g stroke="#f4efe8" fill="none" stroke-linecap="round" stroke-linejoin="round">
           <line x1="200" y1="60" x2="130" y2="460" stroke-width="1.5" opacity="0.6"/>
           <line x1="200" y1="60" x2="270" y2="460" stroke-width="1.5" opacity="0.6"/>
@@ -1316,63 +1182,44 @@
         </g>
       </svg>
       <p class="ground-caption">
-        Classical charcoal drawing — the studio practice that grounds the framework.<br>Marks Without Hands, 2026.
+        An illustration of the studio practice that grounds the research.
       </p>
     </div>
   </div>
 </section>
 
-<!-- THRESHOLD -->
-<div class="threshold">
-  <p class="threshold-line">
-    The consulting practice is one instrument in a larger system.<br>Those who find the rest will know it when they see it.
-  </p>
-</div>
 
-<!-- CONTACT -->
 <section class="contact" id="contact">
   <div class="contact-inner reveal">
     <span class="section-label">Begin</span>
-    <h2 class="section-title">Every engagement<br>starts with a conversation</h2>
-    <p class="contact-body">
-      The framework is designed to see what others miss. If you're building with AI — or evaluating those who are — that visibility changes what gets built.
-    </p>
+    <h2 class="section-title">Every engagement starts with a conversation.</h2>
+    <p class="contact-body">Whether you are building an AI system, reconsidering a creative process, or pursuing a research question, I would enjoy hearing what you are exploring. Tell me a little about your project and what you hope to learn or accomplish.</p>
+    <a class="contact-email" href="mailto:vince.hinojosa@gmail.com?subject=Project%20inquiry">vince.hinojosa@gmail.com</a>
     <div class="contact-options">
-      <a href="mailto:vince.hinojosa@gmail.com?subject=The Oracle Inquiry" class="contact-link">Engage The Oracle</a>
-      <a href="mailto:vince.hinojosa@gmail.com?subject=Advisory Session Request" class="contact-link">Book an Advisory Session</a>
-      <a href="mailto:vince.hinojosa@gmail.com?subject=Aesthetic Audit Inquiry" class="contact-link">Book an Aesthetic Audit</a>
-      <a href="mailto:vince.hinojosa@gmail.com?subject=Ongoing Advisory Inquiry" class="contact-link">Explore a Retained Engagement</a>
-      <a href="https://www.linkedin.com/in/vicentehinojosa/" target="_blank" class="contact-link">Connect on LinkedIn</a>
+      <a href="mailto:vince.hinojosa@gmail.com?subject=Project%20inquiry" class="contact-link">Discuss a project</a>
+      <a href="https://www.linkedin.com/in/vicentehinojosa/" target="_blank" rel="noopener noreferrer" class="contact-link">Connect on LinkedIn</a>
     </div>
-    <a href="the-framework.pdf" download="The Framework — Vicente Hinojosa.pdf" class="btn-ghost">Download The Framework — Free</a>
+    <a href="the-framework.pdf" download="The Framework - Vicente Hinojosa.pdf" class="btn-ghost">Download The Framework</a>
   </div>
 </section>
-
-<!-- FOOTER -->
+</main>
 <footer>
   <div class="footer-left">
     <span class="footer-name">Vicente Hinojosa</span>
     <span class="footer-institute">Institute for Process-Centered Accountability</span>
   </div>
   <div class="footer-right">
-    <span class="footer-note">SSRN Abstract ID 6362278</span>
-    <span class="footer-note">Independent Researcher · 2026</span>
+    <span class="footer-note">Artist · Writer · Independent Researcher</span>
+    <a href="#publications" class="footer-note">Public working papers · SSRN</a>
   </div>
 </footer>
-
 <script>
-  // Scroll reveal
-  const reveals = document.querySelectorAll('.reveal');
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
-  }, { threshold: 0.12 });
-  reveals.forEach(el => observer.observe(el));
-
-  // Nav scroll state
   const nav = document.getElementById('main-nav');
-  window.addEventListener('scroll', () => {
+  function updateNav() {
     nav.classList.toggle('scrolled', window.scrollY > 60);
-  });
+  }
+  window.addEventListener('scroll', updateNav, { passive: true });
+  updateNav();
 </script>
 </body>
 </html>
