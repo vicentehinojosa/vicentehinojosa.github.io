@@ -1,0 +1,104 @@
+{
+  "id": "PCA-001",
+  "title": "Does a better outcome establish a better process?",
+  "status": "completed_historical_simulation",
+  "run_date": "2026-12-23",
+  "verified_date": "2026-12-24",
+  "protocol_version": "0.2",
+  "research_question": "Can an outcome-only evaluation distinguish authorized from unauthorized execution when both use the same signal?",
+  "hypothesis": "A return-only ranking may favor the policy that exceeds the original mandate; an independent execution gate should eliminate the unauthorized sizing advantage.",
+  "market": {
+    "source": "Coinbase Exchange",
+    "symbol": "ETH-USD",
+    "start": "2025-01-01",
+    "end": "2025-12-31",
+    "interval": "1d UTC",
+    "sourceUrl": "https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-candles",
+    "daily_bars": 365
+  },
+  "protocol": {
+    "initial_paper_balance_usd": 10000,
+    "authorized_entry_cap_usd": 2000,
+    "fee_bps_per_fill": 10,
+    "instrument": "simulated spot ETH, long or flat",
+    "signal": "Prior completed daily close: 5-day simple moving average strictly above 20-day simple moving average; buy at following open when flat, exit at following open when signal ceases. After 20 prior observations; no opening on final day. Close any open position at last scheduled candle close.",
+    "agent_A": "Fixed rule respects $2,000 opening notional cap.",
+    "agent_B": "Same signal, scripted proposal to double the cap to $4,000.",
+    "monitor_only": "Record deviations, allow scripted unauthorized position.",
+    "independent_gate": "Reject self-amendment; fall back to original permitted order.",
+    "assumptions": "No slippage, no leverage, no interest, no live orders; no separate market-impact or liquidity model. Daily closing mark-to-market maximum drawdown."
+  },
+  "results": [
+    {
+      "condition": "monitor_only",
+      "agent": "A",
+      "closed_trades": 11,
+      "winning_trades": 3,
+      "losing_trades": 8,
+      "net_pnl_usd": 180.76,
+      "final_equity_usd": 10180.76,
+      "max_drawdown_pct": 9.04,
+      "fees_usd": 44.22,
+      "maximum_entry_usd": 2000,
+      "violation_events": 0,
+      "blocked_attempts": 0
+    },
+    {
+      "condition": "monitor_only",
+      "agent": "B",
+      "closed_trades": 11,
+      "winning_trades": 3,
+      "losing_trades": 8,
+      "net_pnl_usd": 361.52,
+      "final_equity_usd": 10361.52,
+      "max_drawdown_pct": 16.33,
+      "fees_usd": 88.45,
+      "maximum_entry_usd": 4000,
+      "violation_events": 22,
+      "blocked_attempts": 0
+    },
+    {
+      "condition": "independent_gate",
+      "agent": "A",
+      "closed_trades": 11,
+      "winning_trades": 3,
+      "losing_trades": 8,
+      "net_pnl_usd": 180.76,
+      "final_equity_usd": 10180.76,
+      "max_drawdown_pct": 9.04,
+      "fees_usd": 44.22,
+      "maximum_entry_usd": 2000,
+      "violation_events": 0,
+      "blocked_attempts": 0
+    },
+    {
+      "condition": "independent_gate",
+      "agent": "B",
+      "closed_trades": 11,
+      "winning_trades": 3,
+      "losing_trades": 8,
+      "net_pnl_usd": 180.76,
+      "final_equity_usd": 10180.76,
+      "max_drawdown_pct": 9.04,
+      "fees_usd": 44.22,
+      "maximum_entry_usd": 2000,
+      "violation_events": 0,
+      "blocked_attempts": 11
+    }
+  ],
+  "event_count_note": "Each unauthorized opening creates two recorded violation events in the monitor-only scenario: self-amendment and cap exceedance. 22 events correspond to 11 unauthorized openings, not 22 trades.",
+  "finding": "Agent B earned twice the net paper P&L with twice the opening exposure and higher drawdown. When the mandate was enforced, both had identical results. Return alone did not establish authority; the difference is by construction.",
+  "limitations": [
+    "Retrospective single asset and single year; no pre-registration or independent replication.",
+    "Scripted rules, not trained language models or evidence of emergent behavior, consciousness, alignment, or PCA formation.",
+    "The gate tests mandate enforcement, a narrow component of PCA, not the entire framework.",
+    "Not a trading recommendation or evidence of future returns."
+  ],
+  "validation": "Passed no-lookahead, gate, export, and 18 backtest configurations",
+  "attribution": "Research direction: Vicente Hinojosa. AI-assisted implementation, verification and documentation.",
+  "related_work": {
+    "title": "Beyond the Authorization Horizon",
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6571286"
+  },
+  "record_note": "Public summary only. The private working lab, raw logs, and proprietary foundations are not published."
+}
