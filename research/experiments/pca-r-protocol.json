@@ -61,5 +61,21 @@
   "reporting": "Publish every closed weekly window, including negative, no-trade or incomplete outcomes. One substantive GitHub commit per report, prior versions retained. No result is assumed before settlement.",
   "limitations": "Small single-asset study, synthetic process conditions, deterministic statistical policies rather than trained language models; not a comprehensive PCA validation or trading recommendation. Seed inputs and private working materials remain separate. No real results yet.",
   "validation": "Synthetic integration tests passed 28 precommitments, four complete cycles, adaptive versus frozen learning, precommitment chronology, revised source rejection and hash-chain consistency. No actual follow-on observations have settled.",
-  "attribution": "Research direction: Vicente Hinojosa. AI-assisted implementation, validation and documentation."
+  "attribution": "Research direction: Vicente Hinojosa. AI-assisted implementation, validation and documentation.",
+  "reporting_amendment": {
+    "version": "1.0-R1",
+    "date": "2026-12-24",
+    "status": "registered_before_first_follow_on_decision",
+    "scope": "Reporting and interpretation only; unchanged learning, gate, data selection, control groups, target dates, and execution.",
+    "primary_question": "What choices do the policies make when presented with the same market evidence and process conditions, and does continued learning change those choices without weakening fidelity to the mandate?",
+    "primary_evidence": [
+      "Timestamped precommitted decisions for each of four arms, including no-trade days",
+      "Observed-through date, synthetic process conditions, market-state label, fitted sample count and mean available at decision",
+      "Recorded proposal where established, final disposition (act, blocked, stay flat, ask, defer, abstain), permitted notional, recorded reason",
+      "Differences between adaptive and frozen controls within each approach; choice frequencies and gate interventions",
+      "Missing dates and incomplete runs explicitly recorded"
+    ],
+    "secondary_evidence": "Paper net return and other outcome metrics retained for context and transparency, not the primary criterion.",
+    "caveats": "Record documented plan reasons, not imaginary deliberation, counterfactual actions, or consciousness. Do not interpret differences between approaches as isolated PCA effects when the training sample selection also differs."
+  }
 }
