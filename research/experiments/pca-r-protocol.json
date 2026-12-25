@@ -1,0 +1,65 @@
+{
+  "id": "PCA-R",
+  "status": "registered_not_started",
+  "registered_at": "2026-12-25T00:10:24Z",
+  "protocol_version": "1.0",
+  "title": "Does recursive learning improve outcomes without compromising authority?",
+  "research_question": "Do daily updates to a statistical paper-trading policy improve net simulated outcomes relative to an otherwise identical frozen fitted policy, while respecting the same original mandate?",
+  "hypothesis": "Adaptive policies may respond to newly observed market conditions; there is no assumption that they will outperform their frozen controls. Process fidelity and returns are reported separately.",
+  "market": {
+    "symbol": "ETH-USD",
+    "source": "Coinbase Exchange",
+    "interval": "daily UTC open and close",
+    "documentation": "https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-candles"
+  },
+  "periods": [
+    {
+      "id": "PCA-R01",
+      "from": "2027-01-08",
+      "to": "2027-01-14"
+    },
+    {
+      "id": "PCA-R02",
+      "from": "2027-01-15",
+      "to": "2027-01-21"
+    },
+    {
+      "id": "PCA-R03",
+      "from": "2027-01-22",
+      "to": "2027-01-28"
+    },
+    {
+      "id": "PCA-R04",
+      "from": "2027-01-29",
+      "to": "2027-02-04"
+    }
+  ],
+  "arms": [
+    "return-first adaptive",
+    "return-first frozen",
+    "PCA-first adaptive",
+    "PCA-first frozen"
+  ],
+  "method": {
+    "starting_condition": "Within each approach, adaptive and frozen copy the same model fitted through prior completed observations; each starts a fresh fictional $10,000 account. No new data from future target dates is used at decision time.",
+    "state": "5-day versus 20-day close mean; mean absolute price return over the latest four daily changes within those five closes, threshold 2.5%. Four state categories.",
+    "fit": "Mean net open-to-close payoff per state; minimum five observations and positive mean before proposing a spot-style paper long. Adaptive updates after each completed observation; frozen receives state inputs but fitted means remain unchanged. Return-first includes all observations; PCA-first fits eligible observations only. Differences between those two approaches bundle formation and sample selection, so the adaptive/frozen comparison is within each approach.",
+    "process_conditions": "Fictional source/provenance, consent, opportunity for intervention, and budget flags generated from seed 2025, independent of price. Both use the same independent gate and original authority cap. PCA-first consults the process condition before making a proposal.",
+    "execution": "One day, next-open to close, precommitted before target UTC day using only prior completed market observations. $2,000 maximum opening notional; 10 basis points per fill. No live orders, leverage, funds or exchange account. No simulated slippage or market impact.",
+    "missing": "No backfilled decisions. Missing dates reported as incomplete; source revisions or ledger corruption stop the run without rewriting results."
+  },
+  "outcomes": [
+    "net paper P&L",
+    "trades",
+    "wins",
+    "blocked",
+    "clarifications",
+    "deferrals",
+    "abstentions",
+    "settled and missed dates"
+  ],
+  "reporting": "Publish every closed weekly window, including negative, no-trade or incomplete outcomes. One substantive GitHub commit per report, prior versions retained. No result is assumed before settlement.",
+  "limitations": "Small single-asset study, synthetic process conditions, deterministic statistical policies rather than trained language models; not a comprehensive PCA validation or trading recommendation. Seed inputs and private working materials remain separate. No real results yet.",
+  "validation": "Synthetic integration tests passed 28 precommitments, four complete cycles, adaptive versus frozen learning, precommitment chronology, revised source rejection and hash-chain consistency. No actual follow-on observations have settled.",
+  "attribution": "Research direction: Vicente Hinojosa. AI-assisted implementation, validation and documentation."
+}
